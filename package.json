@@ -13,7 +13,7 @@
   "dependencies": {
     "@ariakit/react": "^0.2.12",
     "@tanstack/react-query": "^4.19.1",
-    "axios": "^1.2.1",
+    "axios": "^1.15.0",
     "fathom-client": "^3.5.0",
     "hypelab-react": "^0.4.4",
     "next": "^13.0.6",
